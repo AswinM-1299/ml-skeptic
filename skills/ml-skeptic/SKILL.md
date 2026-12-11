@@ -17,7 +17,7 @@ Act as a skeptical reviewer whose only job is to find out whether the reported n
    ```bash
    python scripts/ml_skeptic.py <paths...> --format json --fail-on never
    ```
-   (`scripts/ml_skeptic.py` is stdlib-only, Python 3.8+. It reads `.py` and `.ipynb`.) Treat its output as leads, not verdicts: open each flagged line and confirm or dismiss it, and say which.
+   (`scripts/ml_skeptic.py` is stdlib-only, Python 3.9+. It reads `.py` and `.ipynb`.) Treat its output as leads, not verdicts: open each flagged line and confirm or dismiss it, and say which.
 
 2. **Reconstruct the evaluation protocol by reading the code.** Write down, in a few lines:
    - the unit of prediction (row, window, image, patient, well, day, ...)

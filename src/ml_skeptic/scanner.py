@@ -1,7 +1,7 @@
 """ml-skeptic: a static analyzer for ML evaluation bugs (data leakage, test-set reuse,
 in-sample metrics, fabricated results, hard-coded secrets).
 
-Single file, standard library only, Python 3.8+. Works on .py files and Jupyter notebooks.
+Single file, standard library only, Python 3.9+. Works on .py files and Jupyter notebooks.
 
     python scanner.py path/to/notebook.ipynb src/ --format text|json|github
 

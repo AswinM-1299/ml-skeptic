@@ -9,7 +9,7 @@
 It's a static analyzer you can run in CI, plus [Agent Skills](https://agentskills.io) that turn Claude Code, Codex, Gemini CLI, Cursor and other skills-compatible agents into a skeptical ML reviewer.
 
 [![ci](https://github.com/AswinM-1299/ml-skeptic/actions/workflows/ci.yml/badge.svg)](https://github.com/AswinM-1299/ml-skeptic/actions/workflows/ci.yml)
-![python](https://img.shields.io/badge/python-3.8%2B-blue)
+![python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
