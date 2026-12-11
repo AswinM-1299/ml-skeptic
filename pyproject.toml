@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Find data leakage and inflated metrics in ML code and notebooks. Static analyzer + Agent Skills for Claude Code, Codex, Gemini CLI and Cursor."
 readme = "README.md"
 license = { text = "MIT" }
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "AswinM-1299" }]
 keywords = ["machine-learning", "data-leakage", "cross-validation", "static-analysis", "jupyter", "agent-skills", "reproducibility"]
 classifiers = [
