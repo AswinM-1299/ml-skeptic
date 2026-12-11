@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="368" viewBox="0 0 900 368" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="900" height="368" fill="#ffffff" rx="10"/>
+<text x="24" y="34" font-size="19" font-weight="700" fill="#1f2328">Accuracy on pure random noise</text>
+<text x="24" y="56" font-size="13" fill="#59636e">Labels carry no signal, so the honest answer is about 50%. Source: examples/noise_demo.py</text>
+<line x1="580.0" y1="64" x2="580.0" y2="330" stroke="#59636e" stroke-dasharray="4 4"/>
+<text x="580.0" y="346" font-size="12" fill="#59636e" text-anchor="middle">chance (50%)</text>
+<text x="24" y="96" font-size="14" fill="#1f2328">Select features, then cross-validate</text>
+<rect x="330" y="76" width="425.0" height="20" rx="3" fill="#cf222e"/>
+<text x="761.0" y="91" font-size="13" font-weight="700" fill="#cf222e" stroke="#fff" stroke-width="3" paint-order="stroke">85%</text>
+<rect x="330" y="100" width="240.0" height="20" rx="3" fill="#1f883d"/>
+<text x="576.0" y="115" font-size="13" font-weight="700" fill="#1f883d" stroke="#fff" stroke-width="3" paint-order="stroke">48%</text>
+<text x="24" y="158" font-size="14" fill="#1f2328">Random K-fold on per-subject data</text>
+<rect x="330" y="138" width="500.0" height="20" rx="3" fill="#cf222e"/>
+<text x="836.0" y="153" font-size="13" font-weight="700" fill="#cf222e" stroke="#fff" stroke-width="3" paint-order="stroke">100%</text>
+<rect x="330" y="162" width="285.0" height="20" rx="3" fill="#1f883d"/>
+<text x="621.0" y="177" font-size="13" font-weight="700" fill="#1f883d" stroke="#fff" stroke-width="3" paint-order="stroke">57%</text>
+<text x="24" y="220" font-size="14" fill="#1f2328">Choose best of 50 runs on the test set</text>
+<rect x="330" y="200" width="311.0" height="20" rx="3" fill="#cf222e"/>
+<text x="647.0" y="215" font-size="13" font-weight="700" fill="#cf222e" stroke="#fff" stroke-width="3" paint-order="stroke">62%</text>
+<rect x="330" y="224" width="253.5" height="20" rx="3" fill="#1f883d"/>
+<text x="589.5" y="239" font-size="13" font-weight="700" fill="#1f883d" stroke="#fff" stroke-width="3" paint-order="stroke">51%</text>
+<text x="24" y="282" font-size="14" fill="#1f2328">Evaluate on the training data</text>
+<rect x="330" y="262" width="500.0" height="20" rx="3" fill="#cf222e"/>
+<text x="836.0" y="277" font-size="13" font-weight="700" fill="#cf222e" stroke="#fff" stroke-width="3" paint-order="stroke">100%</text>
+<rect x="330" y="286" width="272.0" height="20" rx="3" fill="#1f883d"/>
+<text x="608.0" y="301" font-size="13" font-weight="700" fill="#1f883d" stroke="#fff" stroke-width="3" paint-order="stroke">54%</text>
+<rect x="670" y="22" width="12" height="12" fill="#cf222e"/><text x="688" y="33" font-size="13" fill="#1f2328">with the mistake</text>
+<rect x="670" y="42" width="12" height="12" fill="#1f883d"/><text x="688" y="53" font-size="13" fill="#1f2328">done correctly</text>
+</svg>

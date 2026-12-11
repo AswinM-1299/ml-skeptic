@@ -1,0 +1,23 @@
+name: "ml-skeptic"
+description: "Fail the build when ML code leaks test data, reuses the test set, or reports in-sample metrics."
+branding:
+  icon: "alert-triangle"
+  color: "orange"
+inputs:
+  paths:
+    description: "Space-separated files or folders to scan (.py and .ipynb)"
+    default: "."
+  fail-on:
+    description: "error | warning | info | never"
+    default: "error"
+  args:
+    description: "Extra arguments, e.g. --ignore MS010"
+    default: ""
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - shell: bash
+      run: python "${{ github.action_path }}/src/ml_skeptic/scanner.py" ${{ inputs.paths }} --format github --fail-on ${{ inputs.fail-on }} ${{ inputs.args }}
